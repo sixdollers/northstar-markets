@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101311" />
+    <meta name="description" content="Northstar Markets illustrative trading dashboard preview." />
+    <title>Northstar Markets — Demo dashboard</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="index.html" aria-label="Northstar Markets home">
+          <span class="brand-mark">N</span>
+          <span class="brand-name">northstar<span>markets</span></span>
+        </a>
+        <div class="side-label">Workspace</div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="nav-item active" href="#overview"><span class="nav-icon">⌂</span>Overview</a>
+          <a class="nav-item" href="#markets"><span class="nav-icon">◈</span>Markets</a>
+          <a class="nav-item" href="#portfolio"><span class="nav-icon">▤</span>Portfolio</a>
+          <a class="nav-item" href="#history"><span class="nav-icon">◷</span>History</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="help-card">
+            <div class="help-icon">?</div>
+            <div><strong>Need a hand?</strong><span>Visit our help center</span></div>
+            <span class="arrow">↗</span>
+          </div>
+          <button class="profile-button" type="button">
+            <span class="avatar">JD</span>
+            <span class="profile-copy"><strong>Jordan Davis</strong><small>Personal account</small></span>
+            <span class="more">···</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-content" id="overview">
+        <header class="topbar">
+          <button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+          <div class="breadcrumb">Workspace <span>/</span> <strong>Overview</strong></div>
+          <div class="top-actions">
+            <span class="demo-pill"><i></i> DEMO DATA</span>
+            <button class="icon-button" aria-label="Notifications">♧<b></b></button>
+            <button class="top-avatar" aria-label="Account menu">JD</button>
+          </div>
+        </header>
+
+        <section class="page-heading">
+          <div>
+            <div class="eyebrow">MONDAY, DECEMBER 14, 2026</div>
+            <h1>Good morning, Jordan <span>✦</span></h1>
+            <p>Here’s what’s happening with your markets today.</p>
+          </div>
+          <button class="outline-button" type="button" id="watchlistButton"><span>＋</span> Add to watchlist</button>
+        </section>
+
+        <div class="notice" role="status">
+          <span class="notice-icon">i</span>
+          <span><strong>Preview only.</strong> Prices are illustrative and orders are unavailable until a broker is connected.</span>
+          <button class="notice-close" aria-label="Dismiss notice" id="dismissNotice">×</button>
+        </div>
+
+        <section class="summary-grid" aria-label="Account summary">
+          <article class="summary-card balance-card">
+            <div class="card-top"><span>Account balance</span><button aria-label="More balance options">···</button></div>
+            <div class="balance-amount">$24,680<span>.50</span></div>
+            <div class="balance-bottom"><span class="change positive">↗ 2.45%</span><span>vs. last month</span><span class="balance-icon">◉</span></div>
+          </article>
+          <article class="summary-card">
+            <div class="card-top"><span>Open positions</span><span class="small-icon green-icon">↗</span></div>
+            <div class="metric-value">04</div>
+            <div class="metric-caption">Across 3 markets</div>
+          </article>
+          <article class="summary-card">
+            <div class="card-top"><span>Today's P&amp;L</span><span class="small-icon">⌁</span></div>
+            <div class="metric-value green-text">+$384<span class="decimal">.20</span></div>
+            <div class="metric-caption"><span class="change positive">+1.58%</span> today</div>
+          </article>
+          <article class="summary-card">
+            <div class="card-top"><span>Margin level</span><span class="small-icon">◎</span></div>
+            <div class="metric-value">482<span class="decimal">.6%</span></div>
+            <div class="metric-caption"><span class="status-dot"></span>Healthy</div>
+          </article>
+        </section>
+
+        <section class="content-grid">
+          <article class="panel chart-panel" id="markets">
+            <div class="panel-heading chart-heading">
+              <div>
+                <div class="instrument-title">
+                  <span class="currency-icon" id="currencyIcon">€</span>
+                  <div><h2 id="instrumentName">EUR / USD</h2><span class="instrument-meta" id="instrumentMeta">Euro / US Dollar <span class="market-open"><i></i> Market open</span></span></div>
+                  <button class="star-button" id="favoriteButton" aria-label="Add instrument to favorites">☆</button>
+                </div>
+              </div>
+              <button class="chart-menu" aria-label="Chart options">···</button>
+            </div>
+            <div class="quote-row">
+              <div><span class="quote-label">DEMO PRICE</span><strong id="instrumentPrice">1.08426</strong><span class="quote-change positive" id="instrumentChange">+0.00142 (0.13%)</span></div>
+              <div class="chart-actions">
+                <div class="timeframes" aria-label="Chart time range">
+                  <button data-range="1D" class="selected">1D</button><button data-range="1W">1W</button><button data-range="1M">1M</button><button data-range="1Y">1Y</button>
+                </div>
+                <button class="chart-type" aria-label="Chart style">▥</button>
+              </div>
+            </div>
+            <div class="chart-area">
+              <div class="chart-y-labels"><span>1.0890</span><span>1.0870</span><span>1.0850</span><span>1.0830</span><span>1.0810</span></div>
+              <svg class="price-chart" viewBox="0 0 760 250" preserveAspectRatio="none" role="img" aria-label="Illustrative EUR USD price chart">
+                <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#b6f268" stop-opacity=".22"/><stop offset="100%" stop-color="#b6f268" stop-opacity="0"/></linearGradient></defs>
+                <g class="grid-lines"><path d="M0 22H760 M0 72H760 M0 122H760 M0 172H760 M0 222H760"/></g>
+                <path id="chartArea" class="chart-fill" d="M0 177 L30 166 L59 173 L88 145 L117 151 L146 132 L175 144 L204 109 L233 119 L262 96 L291 107 L320 86 L349 104 L378 73 L407 83 L436 59 L465 72 L494 45 L523 56 L552 35 L581 49 L610 25 L639 43 L668 28 L697 36 L726 17 L760 23 L760 250 L0 250Z"/>
+                <path id="chartLine" class="chart-line" d="M0 177 L30 166 L59 173 L88 145 L117 151 L146 132 L175 144 L204 109 L233 119 L262 96 L291 107 L320 86 L349 104 L378 73 L407 83 L436 59 L465 72 L494 45 L523 56 L552 35 L581 49 L610 25 L639 43 L668 28 L697 36 L726 17 L760 23"/>
+                <line id="priceGuide" x1="0" y1="23" x2="760" y2="23" class="price-guide"/>
+                <circle id="priceDot" cx="760" cy="23" r="4" class="price-dot"/>
+                <rect x="681" y="12" width="79" height="22" rx="4" class="price-tag"/>
+                <text x="720" y="27" text-anchor="middle" class="price-tag-text">1.08426</text>
+              </svg>
+              <div class="chart-x-labels"><span>09:00</span><span>11:00</span><span>13:00</span><span>15:00</span><span>17:00</span><span>19:00</span></div>
+            </div>
+            <div class="chart-footer"><span>◉ All prices shown are illustrative</span><span>Last updated just now</span></div>
+          </article>
+
+          <article class="panel watchlist-panel">
+            <div class="panel-heading"><div><h2>Watchlist</h2><span class="panel-subtitle">Keep an eye on your markets</span></div><button class="text-button" id="editWatchlist">Edit</button></div>
+            <div class="watchlist-tabs"><button class="active">All assets <span>6</span></button><button>Favorites <span>2</span></button><button class="add-tab" aria-label="Add watchlist">＋</button></div>
+            <div class="asset-list" id="assetList">
+              <button class="asset-row active" data-symbol="EUR/USD"><span class="asset-badge euro">€</span><span class="asset-info"><strong>EUR/USD</strong><small>Euro / US Dollar</small></span><span class="asset-quote"><strong>1.08426</strong><small class="positive">+0.13%</small></span><svg class="sparkline up" viewBox="0 0 58 24"><path d="M1 19 L9 16 L16 18 L23 11 L30 14 L38 8 L45 12 L52 3 L57 5"/></svg></button>
+              <button class="asset-row" data-symbol="GBP/USD"><span class="asset-badge pound">£</span><span class="asset-info"><strong>GBP/USD</strong><small>British Pound / US Dollar</small></span><span class="asset-quote"><strong>1.27148</strong><small class="positive">+0.08%</small></span><svg class="sparkline up" viewBox="0 0 58 24"><path d="M1 17 L9 19 L16 13 L23 15 L30 8 L38 12 L45 7 L52 9 L57 3"/></svg></button>
+              <button class="asset-row" data-symbol="USD/JPY"><span class="asset-badge yen">¥</span><span class="asset-info"><strong>USD/JPY</strong><small>US Dollar / Japanese Yen</small></span><span class="asset-quote"><strong>149.362</strong><small class="negative">−0.21%</small></span><svg class="sparkline down" viewBox="0 0 58 24"><path d="M1 4 L9 9 L16 6 L23 12 L30 10 L38 17 L45 13 L52 20 L57 17"/></svg></button>
+              <button class="asset-row" data-symbol="XAU/USD"><span class="asset-badge gold">Au</span><span class="asset-info"><strong>XAU/USD</strong><small>Gold / US Dollar</small></span><span class="asset-quote"><strong>2,648.30</strong><small class="positive">+0.42%</small></span><svg class="sparkline up" viewBox="0 0 58 24"><path d="M1 20 L9 14 L16 17 L23 9 L30 12 L38 6 L45 10 L52 2 L57 4"/></svg></button>
+              <button class="asset-row" data-symbol="BTC/USD"><span class="asset-badge bitcoin">₿</span><span class="asset-info"><strong>BTC/USD</strong><small>Bitcoin / US Dollar</small></span><span class="asset-quote"><strong>97,482.15</strong><small class="positive">+1.26%</small></span><svg class="sparkline up" viewBox="0 0 58 24"><path d="M1 21 L9 15 L16 18 L23 10 L30 14 L38 7 L45 9 L52 2 L57 3"/></svg></button>
+              <button class="asset-row" data-symbol="US500"><span class="asset-badge index">500</span><span class="asset-info"><strong>US 500</strong><small>US 500 Index</small></span><span class="asset-quote"><strong>6,051.25</strong><small class="negative">−0.06%</small></span><svg class="sparkline down" viewBox="0 0 58 24"><path d="M1 5 L9 8 L16 4 L23 12 L30 9 L38 15 L45 12 L52 20 L57 17"/></svg></button>
+            </div>
+            <button class="view-markets">Explore all markets <span>→</span></button>
+          </article>
+        </section>
+
+        <section class="panel positions-panel" id="portfolio">
+          <div class="panel-heading positions-heading">
+            <div><h2>Open positions <span class="count-badge">4</span></h2><span class="panel-subtitle">Your current market exposure</span></div>
+            <button class="text-button">View all <span>→</span></button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>INSTRUMENT</th><th>TYPE</th><th>VOLUME</th><th>OPEN PRICE</th><th>CURRENT PRICE</th><th>TAKE PROFIT / STOP LOSS</th><th>UNREALIZED P&amp;L</th><th></th></tr></thead>
+              <tbody>
+                <tr><td><span class="table-instrument"><span class="mini-currency">€</span><strong>EUR/USD</strong></span></td><td><span class="trade-type buy">Buy</span></td><td>0.50 lots</td><td>1.08142</td><td>1.08426</td><td><span class="muted">— / —</span></td><td class="positive">+$142.00</td><td><button class="row-more" aria-label="More position options">···</button></td></tr>
+                <tr><td><span class="table-instrument"><span class="mini-currency pound-mini">£</span><strong>GBP/USD</strong></span></td><td><span class="trade-type buy">Buy</span></td><td>0.20 lots</td><td>1.26980</td><td>1.27148</td><td><span class="muted">1.2800 / 1.2600</span></td><td class="positive">+$33.60</td><td><button class="row-more" aria-label="More position options">···</button></td></tr>
+                <tr><td><span class="table-instrument"><span class="mini-currency gold-mini">Au</span><strong>XAU/USD</strong></span></td><td><span class="trade-type sell">Sell</span></td><td>0.10 lots</td><td>2,652.10</td><td>2,648.30</td><td><span class="muted">2,620 / 2,670</span></td><td class="positive">+$38.00</td><td><button class="row-more" aria-label="More position options">···</button></td></tr>
+                <tr><td><span class="table-instrument"><span class="mini-currency yen-mini">¥</span><strong>USD/JPY</strong></span></td><td><span class="trade-type sell">Sell</span></td><td>0.15 lots</td><td>149.210</td><td>149.362</td><td><span class="muted">148.50 / 150.00</span></td><td class="negative">−$15.22</td><td><button class="row-more" aria-label="More position options">···</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-note">Illustrative positions for interface preview only.</div>
+        </section>
+        <footer class="footer"><span>© 2026 Northstar Markets</span><span>Demo interface · Not investment advice</span><a href="#overview">Back to top ↑</a></footer>
+      </main>
+      <aside class="trade-drawer" aria-label="Order ticket">
+        <div class="drawer-header"><div><span class="eyebrow">ORDER TICKET</span><h2>New order</h2></div><span class="lock-icon" title="Orders unavailable">⌑</span></div>
+        <label class="field-label" for="orderAsset">Instrument</label>
+        <div class="select-box"><span id="orderCurrency">€</span><strong id="orderSymbol">EUR/USD</strong><span class="select-caret">⌄</span></div>
+        <div class="buy-sell-row"><button class="side-choice active" data-side="buy">Buy <span>1.08426</span></button><button class="side-choice" data-side="sell">Sell <span>1.08412</span></button></div>
+        <label class="field-label" for="volume">Volume (lots)</label>
+        <div class="input-wrap"><input id="volume" type="number" value="0.10" min="0.01" step="0.01" disabled /><span>Lots</span></div>
+        <div class="field-split"><label class="field-label" for="takeProfit">Take profit</label><label class="field-label" for="stopLoss">Stop loss</label></div>
+        <div class="field-split"><div class="input-wrap"><input id="takeProfit" placeholder="Optional" disabled /></div><div class="input-wrap"><input id="stopLoss" placeholder="Optional" disabled /></div></div>
+        <div class="order-summary"><span>Estimated margin</span><strong>—</strong></div>
+        <button class="place-order" disabled title="Connect a broker before placing orders">Connect broker to trade</button>
+        <p class="broker-note"><span>ⓘ</span> Trading is disabled. A licensed broker connection is required before orders can be placed.</p>
+        <div class="market-info"><div><span>Market status</span><strong><i></i> Open</strong></div><div><span>Spread</span><strong>Demo</strong></div></div>
+      </aside>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
