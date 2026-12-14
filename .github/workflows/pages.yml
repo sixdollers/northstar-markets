@@ -24,9 +24,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Setup Pages
-        uses: actions/configure-pages
+        uses: actions/configure-pages@v5
         with:
-          enablement: true@v5
+          enablement: true
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
